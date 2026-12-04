@@ -73,8 +73,8 @@ Sigue estos pasos para desplegar el proyecto en tu máquina local:
 
 1.  **Clonar el repositorio:**
     ```bash
-    git clone <URL_DEL_REPOSITORIO>
-    cd MyShop
+    git clone https://github.com/Vicente-codes/laravel-myshop-custom-camis
+    cd laravel-myshop-custom-camis
     ```
 
 2.  **Instalar dependencias de PHP:**
@@ -170,6 +170,13 @@ Laravel Cloud inyecta por sí mismo algunas variables (APP_ENV, APP_DEBUG, APP_U
 
 La siembra de la demo se ejecuta una sola vez desde la consola de Laravel Cloud con `php artisan db:seed --force`, después de definir `ALLOW_DEMO_SEED=true` y las contraseñas de demo. Al terminar, vuelve a poner `ALLOW_DEMO_SEED=false`.
 
+## Qué resolví y aprendí
+
+- **Carrito por variantes:** el mismo producto en distintas tallas se gestiona como líneas separadas.
+- **Roles y permisos:** panel de administración protegido con middleware.
+- **Demo segura:** registro cerrado, límite de envíos en el contacto y `noindex`.
+- **Despliegue:** publicación en Laravel Cloud con variables de entorno y siembra de datos controlada.
+
 ## Autores y Créditos
 
 *   **Vicente** - Desarrollador Principal - [GitHub](https://github.com/Vicente-codes)
@@ -179,6 +186,3 @@ La siembra de la demo se ejecuta una sola vez desde la consola de Laravel Cloud 
 ## Licencia
 
 Este proyecto es para **Uso Educativo**.
-
----
-*Este proyecto fue desarrollado como parte de un ejercicio académico/práctico.*
