@@ -12,7 +12,7 @@ Puedes probar la aplicación desplegada en Laravel Cloud:
 
 En la demo se puede recorrer el catálogo y las categorías, consultar la ficha de cada producto con sus tallas, usar el carrito con la oferta de descuento por volumen (a partir de 100 unidades) y otras promociones por producto y enviar el formulario de contacto.
 
-El registro de usuarios está cerrado en la demo. Las credenciales de acceso se facilitan en privado y se pueden solicitar a través del [portfolio](https://vicente-codes-portfolio-web.vercel.app/proyectos/custom-camis).
+El registro de usuarios está cerrado en la demo. Las credenciales de acceso se facilitan en privado y se pueden solicitar a través del [portfolio](https://vicente-codes-portfolio-web.vercel.app/).
 
 ### Limitaciones de la demo
 
@@ -23,7 +23,7 @@ El registro de usuarios está cerrado en la demo. Las credenciales de acceso se 
 
 ## Demo visual
 
-Puedes consultar un recorrido visual de la aplicación en la página de detalle de Custom Camis:
+Puedes realizar un recorrido visual de la aplicación en la página de especificaciones de Custom Camis. El vídeo incluye el acceso al panel de administrador donde se manejan usuarios/roles y se gestiona el CRUD de productos:
 
 ▶️ [Ver recorrido de Custom Camis](https://vicente-codes-portfolio-web.vercel.app/proyectos/custom-camis)
 
